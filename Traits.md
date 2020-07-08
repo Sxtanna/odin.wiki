@@ -24,13 +24,13 @@ trait 'name'{(property declarations)} {
 
 ```
 trait Person {
-  val name: String
+  val name: Txt
   val age: Int
 }
 
 // or in shorthand
 
-trait Person(val name: String, val age: Int)
+trait Person(val name: Txt, val age: Int)
 ```
 
 trait with functions

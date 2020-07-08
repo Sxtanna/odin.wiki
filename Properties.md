@@ -26,3 +26,12 @@ this can also be defined without a type
 expressions will be evaluated before assigned to properties
 
 `val five = 3 + 2` // this will evaluate to `5` obviously...
+
+
+example of reassignment
+
+```
+var number: Int = 0
+
+number = 20
+```

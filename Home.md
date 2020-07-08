@@ -1,0 +1,17 @@
+# **Odin Programming Language Wiki**
+
+### Languages Features
+* Properties
+* Functions
+* Traits
+* Classes
+* Casting
+* Console Access
+  * Pull
+  * Push
+* Control Flow
+  * When
+  * Case
+  * Loop
+* JVM Interop
+  * Java

@@ -12,7 +12,7 @@
 3. type <sup>(optional)</sup>
   * Property types must follow `UpperCamelCase` naming standards, if not defined it will be inferred.
 4. expression
-  * The assignment expression of a property is a fully evaluated expression, and as such can be _almost_ anything.
+  * The assignment expression of a property is fully evaluated, and as such can be _almost_ anything.
 
 ***
 

@@ -4,7 +4,7 @@
 * [Properties](Properties)
 * [Functions](Functions)
 * [Traits](Traits)
-* Classes
+* [Classes](Classes)
 * Casting
 * Console Access
   * Pull

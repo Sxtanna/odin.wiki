@@ -1,8 +1,9 @@
-[Language Features](Home)
-* [Properties](Properties)
-* [Functions](Functions)
-* [Traits](Traits)
-* [Classes](Classes)
+### [Language Features](Home)
+***
+* #### [Properties](Properties)
+* #### [Functions](Functions)
+* #### [Traits](Traits)
+* #### [Classes](Classes)
 ***
 * <details>
   <summary>Console Access</summary>
@@ -10,6 +11,7 @@
   * Pull
   * Push
   </details>
+
 * <details>
   <summary>Control Flow</summary>
 
@@ -17,6 +19,7 @@
   * Case
   * Loop
   </details>
+
 * <details>
   <summary>JVM Interop</summary>
 

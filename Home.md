@@ -5,7 +5,6 @@
 * [Functions](Functions)
 * [Traits](Traits)
 * [Classes](Classes)
-* Casting
 * Console Access
   * Pull
   * Push

@@ -1,7 +1,7 @@
 # **Odin Programming Language Wiki**
 
 ### Languages Features
-* Properties
+* [Properties](Properties)
 * Functions
 * Traits
 * Classes

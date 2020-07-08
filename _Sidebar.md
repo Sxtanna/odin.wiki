@@ -3,6 +3,7 @@
 * [Functions](Functions)
 * [Traits](Traits)
 * [Classes](Classes)
+***
 * <details>
   <summary>Console Access</summary>
 

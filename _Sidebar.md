@@ -1,1 +1,14 @@
 [Language Features](Home)
+* [Properties](Properties)
+* [Functions](Functions)
+* [Traits](Traits)
+* [Classes](Classes)
+* Console Access
+  * Pull
+  * Push
+* Control Flow
+  * When
+  * Case
+  * Loop
+* JVM Interop
+  * Java

@@ -3,12 +3,21 @@
 * [Functions](Functions)
 * [Traits](Traits)
 * [Classes](Classes)
-* Console Access
+* <details>
+  <summary>Console Access</summary>
+
   * Pull
   * Push
-* Control Flow
+  </details>
+* <details>
+  <summary>Control Flow</summary>
+
   * When
   * Case
   * Loop
-* JVM Interop
+  </details>
+* <details>
+  <summary>JVM Interop</summary>
+
   * Java
+  </details>

@@ -3,7 +3,7 @@
 ### Languages Features
 * [Properties](Properties)
 * [Functions](Functions)
-* Traits
+* [Traits](Traits)
 * Classes
 * Casting
 * Console Access

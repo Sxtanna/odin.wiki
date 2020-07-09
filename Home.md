@@ -6,8 +6,8 @@
 * [Traits](Traits)
 * [Classes](Classes)
 * Console Access
-  * Pull
-  * Push
+  * [Pull](Pull)
+  * [Push](Push)
 * Control Flow
   * When
   * Case

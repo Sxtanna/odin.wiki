@@ -2,7 +2,7 @@
 
 #### Syntax
 ```
-pull{::['type']}{('text prompt')}
+pull{::['type']}{("'text prompt'")}
 ```
 
 ***

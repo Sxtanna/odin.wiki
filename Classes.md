@@ -27,7 +27,7 @@ class 'name'{(property declarations)}{::['super types']} {
 ```
 trait Being(val name: Txt)
 
-class Human::[Being](val age: Int) {
+class Human(val age: Int)::[Being] {
   fun sayMyName {
     push "My name is $name"
   }

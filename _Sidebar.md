@@ -15,7 +15,7 @@
 * <details open>
   <summary>Control Flow</summary>
 
-  * When
+  * [When/Else](When-Else)
   * Case
   * Loop
   </details>

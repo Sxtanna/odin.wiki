@@ -5,14 +5,14 @@
 * #### [Traits](Traits)
 * #### [Classes](Classes)
 ***
-* <details>
+* <details open>
   <summary>Console Access</summary>
 
   * [Pull](Pull)
   * [Push](Push)
   </details>
 
-* <details>
+* <details open>
   <summary>Control Flow</summary>
 
   * When
@@ -20,7 +20,7 @@
   * Loop
   </details>
 
-* <details>
+* <details open>
   <summary>JVM Interop</summary>
 
   * Java

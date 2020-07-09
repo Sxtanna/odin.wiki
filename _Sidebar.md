@@ -8,8 +8,8 @@
 * <details>
   <summary>Console Access</summary>
 
-  * Pull
-  * Push
+  * [Pull](Pull)
+  * [Push](Push)
   </details>
 
 * <details>

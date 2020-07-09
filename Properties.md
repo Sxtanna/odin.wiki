@@ -1,7 +1,7 @@
 ### Properties are very simple and have a signature of either 3 or 4 values.
 
 #### Syntax
-`[val|var] 'name'{: 'type'} = {expression}`
+`[val|var] 'name'{: 'type'} = 'expression'`
 
 ***
 

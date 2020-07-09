@@ -39,5 +39,5 @@ class Human(val age: Int)::[Being] {
 
 val sxtanna = Human { name: "Sxtanna", age: 21 }
 sxtanna.sayMyName() // prints "My name is Sxtanna" to console.
-sxtanna.sayMyAge() // prints "My age is 21" to console.
+sxtanna.sayMyAge()  // prints "My age is 21" to console.
 ```

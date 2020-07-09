@@ -9,7 +9,7 @@
   * [Pull](Pull)
   * [Push](Push)
 * Control Flow
-  * [When/Else](When/Else)
+  * [When/Else](When-Else)
   * Case
   * Loop
 * JVM Interop
